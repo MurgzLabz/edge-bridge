@@ -71,5 +71,8 @@ Each game system has an adapter in `scripts/systems/`. To add a new one, copy `g
 
 Releases are built by `.github/workflows/release.yml`: publish a GitHub Release tagged like `v1.0.0`, and it stamps the version into `module.json`, zips the module and attaches both files.
 
+## How it's made
+Designed, tested and maintained by me, a GM, at my own table. Built with AI coding assistance.
+
 ## License
 MIT. See [LICENSE](LICENSE).

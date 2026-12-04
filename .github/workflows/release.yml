@@ -1,0 +1,37 @@
+# Builds the Foundry release files whenever you publish a GitHub Release tagged like v1.0.0.
+# It sets the version and download link in module.json, zips the module, and attaches
+# module.json + murgz-edge-bridge.zip to the release so Foundry can install and update it.
+name: Release module
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Work out the version from the tag
+        run: echo "VERSION=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
+
+      - name: Stamp version and download link into module.json
+        run: |
+          jq --arg v "$VERSION" \
+             --arg d "https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/murgz-edge-bridge.zip" \
+             --arg m "https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/module.json" \
+             '.version=$v | .download=$d | .manifest=$m' module.json > module.tmp && mv module.tmp module.json
+
+      - name: Zip the module
+        run: zip -r murgz-edge-bridge.zip module.json scripts README.md LICENSE CHANGELOG.md
+
+      - name: Attach files to the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            module.json
+            murgz-edge-bridge.zip

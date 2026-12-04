@@ -1,0 +1,26 @@
+{
+  "id": "murgz-edge-bridge",
+  "title": "Edge Bridge (Table Tracker)",
+  "description": "Sends your live combat to the Table Tracker - GM Screen (5e 2024) widget on a CORSAIR XENEON EDGE: turn order, HP, conditions, rolls and more. Full support for D&D 5e (2024 and 2014) and Daggerheart; any other system gets turn order, token bars and conditions. Nothing leaves your PC.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Murgz",
+      "url": "https://github.com/NateMurgz"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/edge-bridge.js"
+  ],
+  "url": "https://github.com/NateMurgz/edge-bridge",
+  "bugs": "https://github.com/NateMurgz/edge-bridge/issues",
+  "readme": "https://github.com/NateMurgz/edge-bridge#readme",
+  "changelog": "https://github.com/NateMurgz/edge-bridge/blob/main/CHANGELOG.md",
+  "license": "https://github.com/NateMurgz/edge-bridge/blob/main/LICENSE",
+  "manifest": "https://github.com/NateMurgz/edge-bridge/releases/latest/download/module.json",
+  "download": "https://github.com/NateMurgz/edge-bridge/releases/download/v1.0.0/murgz-edge-bridge.zip"
+}

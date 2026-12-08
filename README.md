@@ -15,7 +15,7 @@ It's the free companion to Table Tracker, which is sold on the Elgato Marketplac
 2. Click **Install Module**.
 3. Paste this into **Manifest URL** at the bottom and click **Install**:
    ```
-   https://github.com/NateMurgz/edge-bridge/releases/latest/download/module.json
+   https://github.com/MurgzLabz/edge-bridge/releases/latest/download/module.json
    ```
 4. Launch your world, open **Game Settings → Manage Modules**, tick **Edge Bridge (Table Tracker)** and save.
 5. In iCUE, open the Table Tracker - GM Screen (5e 2024) widget's settings and set **Source** to **Foundry VTT (Edge Bridge)**.
